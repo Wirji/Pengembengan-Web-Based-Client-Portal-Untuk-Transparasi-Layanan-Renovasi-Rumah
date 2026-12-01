@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masuk - RuangBaru</title>
+  <meta name="description" content="Halaman masuk klien dan mitra RuangBaru Kontraktor Perumahan.">
+  <meta name="theme-color" content="#14213d">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="login-page">
+
+  <main class="login-wrap">
+    <div class="login-card">
+      <div class="login-head">
+        <span class="logo">
+          <span class="logo-mark"><img src="images/icons/logo-mark.png" alt="" width="22" height="22"></span>
+          RuangBaru
+        </span>
+        <h1>Masuk ke Akun</h1>
+        <p>Silakan masuk menggunakan akun Anda untuk mengakses halaman utama RuangBaru.</p>
+      </div>
+
+      <!-- Formalitas murni HTML: submit mengarah ke index.html -->
+      <form action="index.html" method="get" class="login-form">
+        <div class="field">
+          <label for="login-email">Email atau Username</label>
+          <input type="text" id="login-email" name="user" placeholder="contoh@email.com" required>
+        </div>
+
+        <div class="field">
+          <label for="login-pass">Kata Sandi</label>
+          <input type="password" id="login-pass" name="pass" placeholder="Masukkan kata sandi" required>
+        </div>
+
+        <div class="login-options">
+          <label class="remember">
+            <input type="checkbox" name="ingat"> Ingat saya
+          </label>
+          <a href="daftar.html" class="forgot-link">Lupa sandi?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Masuk ke Beranda</button>
+      </form>
+
+      <div class="login-foot">
+        <p>Belum punya akun? <a href="daftar.html">Buat Akun Dulu</a></p>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
